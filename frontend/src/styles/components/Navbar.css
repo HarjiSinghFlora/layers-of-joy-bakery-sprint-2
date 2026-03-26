@@ -1,0 +1,53 @@
+/* Navbar Custom Styles */
+.navbar-logo {
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.navbar-logo:hover {
+  transform: scale(1.05);
+}
+
+.nav-link {
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: white;
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* User Avatar Animation */
+.user-avatar {
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.user-avatar:hover {
+  transform: rotate(15deg) scale(1.1);
+}
+
+/* Mobile Drawer */
+.mobile-drawer .MuiDrawer-paper {
+  background: linear-gradient(180deg, #ffffff 0%, #f8f9fa 100%);
+}
+
+.mobile-menu-item {
+  transition: all 0.3s ease;
+}
+
+.mobile-menu-item:hover {
+  background-color: rgba(212, 155, 59, 0.1);
+  padding-left: 24px;
+}

@@ -1,0 +1,63 @@
+/* Orders Page Styles */
+.orders-stats {
+  margin-bottom: 2rem;
+}
+
+.order-table-row {
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.order-table-row:hover {
+  background-color: rgba(212, 155, 59, 0.05) !important;
+}
+
+.order-status-badge {
+  animation: fadeIn 0.3s ease;
+  font-weight: 600;
+}
+
+.status-updated {
+  animation: highlight 1s ease;
+}
+
+@keyframes highlight {
+  0% {
+    background-color: rgba(212, 155, 59, 0.3);
+  }
+  100% {
+    background-color: transparent;
+  }
+}
+
+/* Order Card for Mobile */
+.order-card {
+  transition: all 0.3s ease;
+  margin-bottom: 16px;
+}
+
+.order-card.expanded {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.order-items-list {
+  max-height: 300px;
+  overflow-y: auto;
+  margin-top: 12px;
+  padding: 8px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+}
+
+/* Receipt Print */
+@media print {
+  .order-receipt {
+    padding: 20px;
+    font-family: monospace;
+  }
+  
+  .order-receipt .MuiPaper-root {
+    box-shadow: none;
+    border: 1px solid #ddd;
+  }
+}

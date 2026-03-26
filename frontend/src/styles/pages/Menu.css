@@ -1,0 +1,51 @@
+.menu-hero {
+  background: linear-gradient(135deg, #d49b3b 0%, #b37b2e 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.menu-hero::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+  animation: rotate 20s linear infinite;
+}
+
+@keyframes rotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.menu-card {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.menu-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.menu-price {
+  background: linear-gradient(135deg, #d49b3b, #b37b2e);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.category-tab {
+  font-weight: 600;
+  text-transform: none;
+  font-size: 1rem;
+}
+
+.category-tab.Mui-selected {
+  color: #d49b3b;
+}
+
+.MuiTabs-indicator {
+  background-color: #d49b3b;
+}
